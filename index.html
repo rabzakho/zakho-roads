@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رێڤەبەریا سەخبێری و پاراستنا رێک و پرا ل زاخۆ</title>
+<link rel="icon" type="image/png" href="krg-logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700;800&family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#0b2239;--p2:#163a5f;--g:#c89d28;--gl:#f7e9be;--bg:#f4f6f9;--w:#ffffff;--t:#1e293b;--m:#64748b;--b:#e2e8f0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Vazirmatn','Noto Sans Arabic',sans-serif;background:var(--bg);color:var(--t);line-height:1.8;direction:rtl}
+header{background:linear-gradient(135deg,var(--p) 0%,var(--p2) 100%);color:var(--w);padding:30px 24px;border-bottom:5px solid var(--g);box-shadow:0 4px 20px rgba(11,34,57,.2)}
+.hc{max-width:1220px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.bb{display:flex;align-items:center;gap:20px}
+.emblem{width:86px;height:86px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid var(--g);box-shadow:0 6px 16px rgba(0,0,0,.3);flex-shrink:0;overflow:hidden;padding:6px}
+.emblem img{width:100%;height:100%;object-fit:contain}
+.gov-sub{font-size:14px;color:#cbd5e1;font-weight:600}
+.gov-adm{font-size:15px;color:var(--gl);font-weight:700;margin-top:2px}
+h1{font-size:24px;font-weight:800;color:var(--w);margin-top:4px}
+.qbtn{background:linear-gradient(135deg,#d4af37,#b8860b);color:#0b2239;text-decoration:none;padding:13px 24px;border-radius:10px;font-weight:800;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.25);display:inline-flex;align-items:center;gap:8px}
+nav{background:var(--w);border-bottom:1px solid var(--b);position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.ni{max-width:1220px;margin:auto;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:0 15px}
+nav a{color:var(--p);text-decoration:none;padding:16px 22px;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
+nav a:hover{color:#b8860b;border-bottom-color:var(--g);background:#f8fafc}
+.hero{background:var(--w);border-bottom:1px solid var(--b);padding:34px 24px;text-align:center}
+.hero-in{max-width:850px;margin:auto}
+.hero h2{color:var(--p);font-size:22px;font-weight:800;margin-bottom:8px}
+.hero p{color:var(--m);font-size:15px}
+.c{max-width:1220px;margin:34px auto;padding:0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-bottom:34px}
+.sbox{background:var(--w);padding:22px 24px;border-radius:14px;border:1px solid var(--b);border-right:6px solid var(--p);box-shadow:0 4px 12px rgba(0,0,0,.04);display:flex;align-items:center;justify-content:space-between}
+.sbox.s2{border-right-color:#0d9488}.sbox.s3{border-right-color:var(--g)}.sbox.s4{border-right-color:#16a34a}
+.sbox span{font-size:14px;color:var(--m);font-weight:700;display:block}
+.sbox h4{font-size:30px;font-weight:800;color:var(--p);margin-top:4px}
+.sico{width:52px;height:52px;border-radius:12px;background:#f1f5f9;display:flex;align-items:center;justify-content:center;font-size:25px}
+.panel{background:var(--w);padding:24px;border-radius:16px;margin-bottom:34px;border:1px solid var(--b);box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.sinput{width:100%;padding:14px 18px;border:2px solid var(--b);border-radius:12px;font-size:15px;font-family:inherit;margin-bottom:18px;background:#f8fafc}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding-top:16px;border-top:1px solid var(--b)}
+.flbl{font-size:13px;font-weight:800;color:var(--m);margin-bottom:10px;display:block}
+.fbtns{display:flex;flex-wrap:wrap;gap:8px}
+.fbtn{background:#f1f5f9;color:var(--t);border:1px solid #cbd5e1;padding:8px 16px;border-radius:8px;cursor:pointer;font-weight:700;font-size:13px;font-family:inherit}
+.fbtn.active{background:var(--p);color:var(--gl);border-color:var(--p)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:26px}
+.card{background:var(--w);border-radius:16px;overflow:hidden;border:1px solid var(--b);box-shadow:0 6px 18px rgba(11,34,57,.06);display:flex;flex-direction:column;justify-content:space-between}
+.banner{height:150px;background:linear-gradient(135deg,#0f2942,#2b6cb0);color:var(--w);padding:18px;position:relative;display:flex;flex-direction:column;justify-content:space-between;background-size:cover;background-position:center}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,34,57,.88) 10%,rgba(11,34,57,.35) 100%);z-index:1}
+.btop,.bbot{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{padding:5px 12px;border-radius:7px;font-size:12px;font-weight:700}
+.t-dir{background:#0d9488;color:#fff}.t-adm{background:var(--g);color:#0b2239}
+.t-type{background:rgba(255,255,255,.2);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.done{background:#16a34a;color:#fff}.ong{background:#ea580c;color:#fff}
+.body{padding:22px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.body h3{color:var(--p);font-size:19px;font-weight:800;margin-bottom:10px}
+.desc{font-size:14px;color:#475569;margin-bottom:16px}
+.meta{background:#f8fafc;padding:12px 14px;border-radius:10px;border:1px solid var(--b);font-size:13px;margin-bottom:16px;display:flex;flex-direction:column;gap:6px}
+.ptxt{display:flex;justify-content:space-between;font-size:13px;font-weight:800;color:var(--p);margin-bottom:6px}
+.pbar-bg{background:#e2e8f0;height:10px;border-radius:8px;overflow:hidden}
+.pbar{background:var(--p2);height:100%;border-radius:8px}
+.portal{background:var(--w);padding:34px;border-radius:16px;margin-top:48px;border:1px solid var(--b);border-top:5px solid var(--p)}
+.portal h2{color:var(--p);font-size:22px;font-weight:800;margin-bottom:8px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:22px}
+.pcard{background:#f8fafc;border:1px solid var(--b);padding:24px;border-radius:12px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.pcard h3{color:var(--p);font-size:18px;font-weight:800}
+.pcard p{font-size:14px;color:var(--m)}
+.pbtn{display:inline-block;text-align:center;background:#0d9488;color:#fff;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:700;font-size:14px}
+.pbtn.sec{background:var(--p)}
+.loading{grid-column:1/-1;text-align:center;padding:50px;background:var(--w);border-radius:14px;font-weight:700;color:var(--p)}
+footer{background:var(--p);color:#cbd5e1;text-align:center;padding:34px 20px;margin-top:60px;border-top:5px solid var(--g)}
+.f-main{font-size:16px;color:#fff;font-weight:800;margin-bottom:6px}
+.f-sub{font-size:14px;margin-bottom:16px}
+.dev{display:inline-block;background:rgba(255,255,255,.08);border:1px solid rgba(200,157,40,.4);padding:10px 24px;border-radius:30px;color:var(--gl);font-size:14px;font-weight:700}
+@media(max-width:768px){.hc{justify-content:center;text-align:center}.bb{flex-direction:column}h1{font-size:20px}}
+.staff-wrap{display:none;margin-top:24px;border-top:1px solid var(--b);padding-top:24px}
+.staff-wrap h3{color:var(--p);font-size:19px;font-weight:800;margin-bottom:16px}
+.tbl-box{overflow-x:auto;border:1px solid var(--b);border-radius:12px}
+.stbl{width:100%;border-collapse:collapse;text-align:right;font-size:14px;background:var(--w)}
+.stbl th{background:var(--p);color:var(--w);padding:14px 16px;font-weight:700;border-bottom:3px solid var(--g)}
+.stbl td{padding:12px 16px;border-bottom:1px solid var(--b)}
+.stbl tr:nth-child(even){background:#f8fafc}
+.stbl tr:hover{background:#f1f5f9}
+.stbl td:first-child,.stbl th:first-child{text-align:center;width:65px;font-weight:800;color:var(--p)}
+.role-badge{display:inline-block;background:#eef2f6;color:var(--p2);padding:4px 12px;border-radius:6px;font-weight:700;font-size:13px;border:1px solid #cbd5e1}
+nav a{cursor:pointer}
+nav a.active-tab{color:var(--p);border-bottom-color:var(--g);background:#f1f5f9}
+.page-sec{display:none}
+.page-sec.active-page{display:block;animation:fadeIn .25s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+<header>
+<div class="hc">
+<div class="bb">
+<div class="emblem"><img src="krg-logo.png" alt="لۆگۆیێ حکومەتا هەرێما کوردستانێ"></div>
+<div>
+<div class="gov-sub">حکومەتا هەرێما کوردستانێ - وەزارەتا ئاڤەدانکرن و نیشتەجێکرنێ</div>
+<div class="gov-adm">ئیدارا سەربەخۆ یا زاخۆ</div>
+<h1>رێڤەبەریا سەخبێری و پاراستنا رێک و پرا ل زاخۆ</h1>
+</div>
+</div>
+<a href="https://script.google.com/macros/s/AKfycbzRNahwBexsCgBH5hicsgTuZZViIsdVhqXOymtrtaM3slHapYGp4RQx84AwYSmNkG4E/exec" target="_blank" class="qbtn">+ تۆمارکرنا پرۆژەیێ نوی</a>
+</div>
+</header>
+<nav><div class="ni"><a id="nav-projects" class="active-tab" onclick="switchPage('projects')">تۆمارا پرۆژێن رێڤەبەریێ</a><a id="nav-systems" onclick="switchPage('systems')">فۆرمێ تۆمارێ و سیستەمێ ئالیاتان</a><a id="nav-portal" onclick="switchPage('portal')">پورتاڵێ ستاف و ئەندازیاران</a><a id="nav-contact" onclick="switchPage('contact')">پەیوەندی و ناڤونیشان</a></div></nav>
+<section class="hero"><div class="hero-in"><h2>پلاتفۆرما ئەلیکترۆنی یا چاڤدێری و تۆمارکرنا پرۆژان</h2><p>دویڤچوونا زیندوو بۆ هەمی پرۆژێن قیرکرن، سەخبێریکرنا رێکان، و ئاڤاکرنا قەنتەرە و ئاڤرێژان ل سنورێ ئیدارا سەربەخۆ یا زاخۆ.</p></div></section>
+<div class="c">
+<div id="page-projects" class="page-sec active-page">
+<div class="stats">
+<div class="sbox"><div><span>هەمی پرۆژێن تۆمارکری</span><h4 id="t1">0</h4></div><div class="sico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b2239" stroke-width="2"><path d="M4 19L8 5M16 5l4 14M12 6v2M12 11v2M12 16v2"/></svg></div></div>
+<div class="sbox s2"><div><span>بودجەیا رێڤەبەریێ</span><h4 id="t2">0</h4></div><div class="sico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div></div>
+<div class="sbox s3"><div><span>بودجەیا ئیدارا سەربەخۆ</span><h4 id="t3">0</h4></div><div class="sico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c89d28" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div></div>
+<div class="sbox s4"><div><span>ب دوماهی هاتین (١٠٠٪)</span><h4 id="t4">0</h4></div><div class="sico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div></div>
+</div>
+<div class="panel" id="projects">
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--b)">
+<span id="sync-status" style="font-size:13px;color:var(--m);font-weight:700">داتابەیسێ رێڤەبەریێ: ئامادەیە</span>
+<button type="button" onclick="loadProjects()" class="fbtn" style="background:var(--p);color:var(--gl);border-color:var(--p)">نویکرنا داتایێن نوی (Sync)</button>
+</div>
+<input type="text" id="q" class="sinput" onkeyup="draw()" placeholder="لێگەڕیان ل دویڤ ناڤێ پرۆژەی، گوندی، یان ناحیێ...">
+<div class="fgrid">
+<div><span class="flbl">جوداکرن ل دویڤ بودجەی:</span><div class="fbtns" id="fb-box"><button class="fbtn active" onclick="setB('all',this)">هەمی بودجە</button><button class="fbtn" onclick="setB('رێڤەبەری',this)">بودجەیا رێڤەبەریێ</button><button class="fbtn" onclick="setB('ئیدارا سەربەخۆ',this)">بودجەیا ئیدارا سەربەخۆ</button></div></div>
+<div><span class="flbl">جوداکرن ل دویڤ ڕەوشا کاری:</span><div class="fbtns" id="fs-box"><button class="fbtn active" onclick="setS('all',this)">هەمی ڕەوش</button><button class="fbtn" onclick="setS('ong',this)">یێ بەردەوامە</button><button class="fbtn" onclick="setS('done',this)">ب دوماهی هاتیە (١٠٠٪)</button></div></div>
+</div>
+</div>
+<div id="list" class="grid"><div class="loading">چاڤەڕێ بە، داتایێن پرۆژان ژ بەشێ پلاندانانێ دهێنە خواندن...</div></div>
+</div>
+<div id="page-systems" class="page-sec">
+<div class="portal" style="margin-top:0">
+<h2>فۆرمێ تۆمارێ و سیستەمێ ئالیاتان</h2>
+<p style="color:var(--m);font-size:15px">بەشێ کارپێکرن، تۆمارکرنا پرۆژێن رۆژانە، و چاڤدێریا ئامیر و مەکینەیان ل رێڤەبەریا سەخبێری و پاراستنا رێک و پرا ل زاخۆ:</p>
+<div class="pgrid">
+<div class="pcard"><div><h3>فۆرمێ تۆمارکرنا پرۆژە و کارێن رۆژانە</h3><p>زێدەکرنا راستەوخۆ یا کارێن رۆژانە بۆ ناڤ داتابەیسێ سایتی (پێدڤی ب کۆدێ نهێنی یێ ستافی 2026 هەیە).</p></div><a href="https://script.google.com/macros/s/AKfycbzRNahwBexsCgBH5hicsgTuZZViIsdVhqXOymtrtaM3slHapYGp4RQx84AwYSmNkG4E/exec" target="_blank" class="pbtn">ڤەکرنا فۆرمێ تۆمارکرنێ</a></div>
+<div class="pcard"><div><h3>سیستەمێ چاڤدێریا ئامیرە و مەکینەیان (ئالیات)</h3><p>تۆمارکرن و رێکخستنا دەمژمێرێن کارکرنا ئامیرێن رێڤەبەریێ و پرۆژان.</p></div><a href="#systems" class="pbtn sec">چوونەژوورا سیستەمێ ئالیاتان</a></div>
+</div>
+</div>
+</div>
+<div id="page-portal" class="page-sec">
+<div class="portal" id="portal" style="margin-top:0">
+<h2>پورتاڵێ ستاف و ئەندازیارێن رێڤەبەریێ</h2>
+<p style="color:var(--m);font-size:15px">لیستا فەرمی یا ئەندازیار و ستافێ تەکنیکی ل رێڤەبەریا سەخبێری و پاراستنا رێک و پرا ل زاخۆ (١٧ ئەندام):</p>
+<div class="tbl-box" style="margin-top:22px">
+<table class="stbl">
+<thead>
+<tr>
+<th>ز</th>
+<th>ناڤێ سیانی</th>
+<th>پیشە / پسپۆری</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>برڤان عبدالواحد رمضان</strong></td><td><span class="role-badge">ئەندازیارێ میکانیک</span></td></tr>
+<tr><td>2</td><td><strong>ئیسرا سعید</strong></td><td><span class="role-badge">بەرپرسا بەشێ پلاندانانێ / ئەندازیار</span></td></tr>
+<tr><td>3</td><td><strong>طارق زیاد جعفر</strong></td><td><span class="role-badge">بەرپرسێ بەشێ تەکنیکی / ئەندازیار</span></td></tr>
+<tr><td>4</td><td><strong>دنیا انور امین</strong></td><td><span class="role-badge">بەرپرسا بەشێ ڤەدیتن / ئەندازیار</span></td></tr>
+<tr><td>5</td><td><strong>سیپل تحسین</strong></td><td><span class="role-badge">بەرپرسا بەشێ GIS / ئەندازیار</span></td></tr>
+<tr><td>6</td><td><strong>ماریە شوکت عمر</strong></td><td><span class="role-badge">ئەندازیارا میکانیک</span></td></tr>
+<tr><td>7</td><td><strong>ولید مصطفی فارو</strong></td><td><span class="role-badge">بەرپرسێ لیژنا سەخبیریا بلەز / ئەندازیارێ میکانیک</span></td></tr>
+<tr><td>8</td><td><strong>متین عماد کمال</strong></td><td><span class="role-badge">ئەندازیارێ شارستانی</span></td></tr>
+<tr><td>9</td><td><strong>نیچیرڤان محمد رمضان</strong></td><td><span class="role-badge">ئەندازیارێ شارستانی</span></td></tr>
+<tr><td>10</td><td><strong>عبداللە یوسف عبداللە</strong></td><td><span class="role-badge">ئەندازیارێ شارستانی</span></td></tr>
+<tr><td>11</td><td><strong>نژیار جلال حسین</strong></td><td><span class="role-badge">ئەندازیارێ شارستانی</span></td></tr>
+<tr><td>12</td><td><strong>ایهان فادل حمید</strong></td><td><span class="role-badge">ئەندازیارێ رووپیڤان</span></td></tr>
+<tr><td>13</td><td><strong>خلات حجی احمد</strong></td><td><span class="role-badge">ڕووپیڤەر (مساح)</span></td></tr>
+<tr><td>14</td><td><strong>ادریس عبدالرحمن احمد</strong></td><td><span class="role-badge">ڕووپیڤەر (مساح)</span></td></tr>
+<tr><td>15</td><td><strong>هلز ولید یعقوب</strong></td><td><span class="role-badge">ڕووپیڤەر (مساح)</span></td></tr>
+<tr><td>16</td><td><strong>خولە احمد صالح</strong></td><td><span class="role-badge">ڕووپیڤەر (مساح)</span></td></tr>
+<tr><td>17</td><td><strong>بارزان طیار عبدی</strong></td><td><span class="role-badge">تەکنیککار</span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div id="page-contact" class="page-sec">
+<div class="portal" style="margin-top:0">
+<h2>پەیوەندی و ناڤونیشانێ فەرمی</h2>
+<p style="color:var(--m);font-size:15px">زانیاریێن پەیوەندیکرنێ و جهێ جوگرافی یێ رێڤەبەریا سەخبێری و پاراستنا رێک و پرا ل زاخۆ:</p>
+<div class="pgrid" style="margin-top:24px">
+<div class="pcard">
+<div>
+<h3>ناڤونیشانێ رێڤەبەریێ</h3>
+<p style="font-size:15px;color:var(--t);font-weight:700;margin-top:8px">زاخۆ - نێزیک ئۆڤەرپاسا سەرێ گوندکی</p>
+<p style="font-size:13px;color:var(--m);margin-top:4px">وەزارەتا ئاڤەدانکرن و نیشتەجێکرنێ - ئیدارا سەربەخۆ یا زاخۆ</p>
+</div>
+</div>
+<div class="pcard">
+<div>
+<h3>ژمارێن پەیوەندیێ</h3>
+<div style="margin-top:10px;display:flex;flex-direction:column;gap:10px;font-size:15px">
+<div><span style="color:var(--m);font-weight:700">ژمارا رێڤەبەریێ:</span> <a href="tel:07507107203" dir="ltr" style="color:var(--p);font-weight:800;text-decoration:none">0750 710 7203</a></div>
+<div><span style="color:var(--m);font-weight:700">ئەندازیار بەرەڤان عبدالواحد:</span> <a href="tel:07508479707" dir="ltr" style="color:var(--p);font-weight:800;text-decoration:none">0750 847 9707</a></div>
+</div>
+</div>
+</div>
+</div>
+<div style="margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid var(--b);background:#f8fafc">
+<div style="padding:14px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:1px solid var(--b)">
+<strong style="color:var(--p);font-size:15px">نەخشەیا جوگرافی یا جهێ رێڤەبەریێ (زاخۆ - نێزیک ئۆڤەرپاسا سەرێ گوندکی)</strong>
+<a href="https://www.google.com/maps/search/?api=1&query=37.140194,42.667917" target="_blank" class="pbtn" style="padding:8px 16px;font-size:13px">ڤەکرن د بەرنامێ Google Maps دا (GPS)</a>
+</div>
+<iframe src="https://maps.google.com/maps?q=37.140194,42.667917&z=17&output=embed" width="100%" height="300" style="border:0;display:block" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</div>
+<footer id="contact">
+<div class="f-main">رێڤەبەریا سەخبێری و پاراستنا رێک و پرا ل زاخۆ</div>
+<div class="f-sub">وەزارەتا ئاڤەدانکرن و نیشتەجێکرنێ - ئیدارا سەربەخۆ یا زاخۆ © 2026</div>
+<div class="dev">دیزاین و پەرەپێدانا سیستەمی ژ لایێ: ئەندازیار بەرەڤان عبدالواحد</div>
+</footer>
+<script>
+const URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_Vl-ZGXJKtRsYg6q-U1dIlYNMsu2FsnqpXsU4PRFgQ3zc_0uKOYza_qnrJg9IhbFvlwIj5lIFz_-C/pub?output=csv";
+let data=[],fb='all',fs='all';
+function csv(t){const r=[];let w=[],c='',q=0;for(let i=0;i<t.length;i++){let x=t[i],n=t[i+1];if(x=='"'){if(q&&n=='"'){c+='"';i++}else q=!q}else if(x==','&&!q){w.push(c.trim());c=''}else if((x=='\r'||x=='\n')&&!q){if(x=='\r'&&n=='\n')i++;w.push(c.trim());if(w.some(a=>a!=''))r.push(w);w=[];c=''}else c+=x}if(c!=''||w.length){w.push(c.trim());if(w.some(a=>a!=''))r.push(w)}return r}
+function loadProjects(){const st=document.getElementById('sync-status');if(st)st.textContent='داتایێن نوی ژ Google Sheet دهێنە وەرگرتن...';fetch(URL+'&t='+Date.now()).then(r=>r.text()).then(t=>{const rows=csv(t);data=rows.slice(1).reverse().map(x=>({n:x[0]||'',b:x[1]||'بودجەیا رێڤەبەریێ',tp:x[2]||'سەخبێری',l:x[3]||'زاخۆ',d:x[4]||'',p:parseInt(x[5])||0,st:x[6]||'یێ بەردەوامە',im:x[7]||''}));document.getElementById('t1').textContent=data.length;document.getElementById('t2').textContent=data.filter(x=>x.b.includes('رێڤەبەری')).length;document.getElementById('t3').textContent=data.filter(x=>x.b.includes('ئیدارا')||x.b.includes('سەربەخۆ')).length;document.getElementById('t4').textContent=data.filter(x=>x.p>=100||x.st.includes('دوماهی')).length;if(st)st.textContent='داتابەیس هاتە نویکرن ('+data.length+' پرۆژە تۆمارکرینە)';draw()}).catch(()=>{if(st)st.textContent='ئاریشە د گرێدانا ئینتەرنێتێ دا هەیە'})}
+loadProjects();
+function setB(v,e){fb=v;document.querySelectorAll('#fb-box .fbtn').forEach(b=>b.classList.remove('active'));e.classList.add('active');draw()}
+function setS(v,e){fs=v;document.querySelectorAll('#fs-box .fbtn').forEach(b=>b.classList.remove('active'));e.classList.add('active');draw()}
+function draw(){const q=document.getElementById('q').value.toLowerCase();const f=data.filter(x=>{let d=x.p>=100||x.st.includes('دوماهی');return(fb=='all'||x.b.includes(fb))&&(fs=='all'||(fs=='done'&&d)||(fs=='ong'&&!d))&&(!q||x.n.toLowerCase().includes(q)||x.l.toLowerCase().includes(q)||x.d.toLowerCase().includes(q))});document.getElementById('list').innerHTML=f.length?f.map(x=>{let d=x.p>=100||x.st.includes('دوماهی');let isAdm=x.b.includes('ئیدارا')||x.b.includes('سەربەخۆ');let bg=x.im.startsWith('http')?`style="background-image:url('${x.im}')"`:'';return`<div class="card"><div class="banner" ${bg}><div class="btop"><span class="tag ${isAdm?'t-adm':'t-dir'}">${x.b}</span><span class="tag t-type">${x.tp}</span></div><div class="bbot"><span class="tag ${d?'done':'ong'}">${x.st}</span></div></div><div class="body"><div><h3>${x.n}</h3><p class="desc">${x.d}</p><div class="meta"><div><b>جهـ:</b> ${x.l}</div><div><b>سەرچاوێ بودجەی:</b> ${x.b}</div></div></div><div><div class="ptxt"><span>رێژەیا بجهئینانێ</span><span>${x.p}%</span></div><div class="pbar-bg"><div class="pbar" style="width:${Math.min(x.p,100)}%;${d?'background:#16a34a':''}"></div></div></div></div></div>`}).join(''):'<div class="loading">چ پرۆژە ب ڤان زانیاریان نەهاتنە دیتن.</div>'}
+function toggleStaff(){const b=document.getElementById('staff-box'),t=document.getElementById('staff-btn');if(b.style.display==='block'){b.style.display='none';t.textContent='نیشاندانا لیستا ستافێ تەکنیکی و ئەندازیاران (١٧)'}else{b.style.display='block';t.textContent='ڤەشارتنا لیستا ستافێ تەکنیکی'}}
+function switchPage(p){document.querySelectorAll('.page-sec').forEach(s=>s.classList.remove('active-page'));document.querySelectorAll('.ni a').forEach(a=>a.classList.remove('active-tab'));document.getElementById('page-'+p).classList.add('active-page');document.getElementById('nav-'+p).classList.add('active-tab');window.scrollTo({top:0,behavior:'smooth'})}
+</script>
+</body>
+</html>
