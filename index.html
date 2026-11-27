@@ -225,9 +225,9 @@ const URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_Vl-ZGXJKtRsYg6q-U1
 let data=[],fb='all',fs='all',fn='all';
 function norm(s){return(s||'').toLowerCase().replace(/[ۆ]/g,'و').replace(/[ڕ]/g,'ر').replace(/[ێ]/g,'ی').replace(/[ە]/g,'ه').trim()}
 function getState(x){
-  let s=norm(x.st+' '+x.d);
-  if(s.includes('ژمیریاری')||s.includes('فیزیکی')||s.includes('پارە')||s.includes('سلفە'))return'fin';
-  if(x.p>=100||s.includes('دوماهی')||s.includes('تەمام'))return'done';
+  let s=norm(x.st);
+  if(s.includes('دوماهی')||s.includes('تەمام'))return'done';
+  if(x.p>=100||s.includes('ژمیریاری')||s.includes('فیزیکی'))return'fin';
   return'ong';
 }
 function csv(t){const r=[];let w=[],c='',q=0;for(let i=0;i<t.length;i++){let x=t[i],n=t[i+1];if(x=='"'){if(q&&n=='"'){c+='"';i++}else q=!q}else if(x==','&&!q){w.push(c.trim());c=''}else if((x=='\r'||x=='\n')&&!q){if(x=='\r'&&n=='\n')i++;w.push(c.trim());if(w.some(a=>a!=''))r.push(w);w=[];c=''}else c+=x}if(c!=''||w.length){w.push(c.trim());if(w.some(a=>a!=''))r.push(w)}return r}
